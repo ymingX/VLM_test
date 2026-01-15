@@ -1,0 +1,951 @@
+错误项列表（过滤后字符串中错误字符以红色标注，ANSI）：
+
+[4] id=4
+  ref_filtered: 鄂OTBU7Z
+  pred_filtered: 鄂[31m0[0mTBU7Z
+
+[5] id=5
+  ref_filtered: 闽FB6RMK
+  pred_filtered: [31mA[0mFB6RMK
+
+[6] id=6
+  ref_filtered: 甘N66LK挂
+  pred_filtered: [31m[missing:甘N][0m6[31mZ[0mLK[31m3[0m
+
+[7] id=7
+  ref_filtered: 蒙CSR73挂
+  pred_filtered: [31m[missing:蒙C][0mSR73挂
+
+[14] id=14
+  ref_filtered: 黑ZEZ0UA
+  pred_filtered: 黑ZEZ[31mO[0mUA
+
+[15] id=15
+  ref_filtered: 桂O2NB3T
+  pred_filtered: 桂[31m0[0m2NB3T
+
+[19] id=19
+  ref_filtered: 晋YPKKVS
+  pred_filtered: [31m[missing:晋Y][0mPKKVS
+
+[20] id=20
+  ref_filtered: 粤WX0FX澳
+  pred_filtered: 粤WX[31mO[0mFX澳
+
+[28] id=28
+  ref_filtered: 甘CL6A21
+  pred_filtered: [31mH[0mCL6A21
+
+[34] id=34
+  ref_filtered: 桂WJR98F
+  pred_filtered: [31m[missing:桂W][0mJR98F
+
+[40] id=40
+  ref_filtered: 晋OLBU76
+  pred_filtered: [31m[missing:晋O][0mLBU76
+
+[46] id=46
+  ref_filtered: 辽94L0GX临
+  pred_filtered: 辽94L[31mO[0mGX临
+
+[48] id=48
+  ref_filtered: 新L20999D
+  pred_filtered: [31m[missing:新L][0m20999D
+
+[52] id=52
+  ref_filtered: 宁15N2S5临
+  pred_filtered: [31m[missing:宁15][0mN2S5临
+
+[55] id=55
+  ref_filtered: 沪LDS4289
+  pred_filtered: 沪[31m[missing:L][0mDS4289
+
+[57] id=57
+  ref_filtered: 陕OFH0UB
+  pred_filtered: 陕OFH[31mO[0mUB
+
+[66] id=66
+  ref_filtered: 甘E72V51
+  pred_filtered: [31mH[0m72V51
+
+[67] id=67
+  ref_filtered: 闽O8TWW1
+  pred_filtered: 闽[31m0[0m8TWW1
+
+[72] id=72
+  ref_filtered: 鲁M61RTS
+  pred_filtered: [31mH[0m61RTS
+
+[78] id=78
+  ref_filtered: 赣OX8122
+  pred_filtered: 赣[31m0[0mX8122
+
+[81] id=81
+  ref_filtered: 辽EQAL7B
+  pred_filtered: [31mI[0mEQAL7B
+
+[83] id=83
+  ref_filtered: 京64CZXS9
+  pred_filtered: [31m[missing:京64][0mCZXS9
+
+[88] id=88
+  ref_filtered: 黑ZDDDGC
+  pred_filtered: [31mE[0mZD[31mO[0mDGC
+
+[93] id=93
+  ref_filtered: 皖UBT1R挂
+  pred_filtered: 皖UBT[31mI[0mR挂
+
+[94] id=94
+  ref_filtered: 鲁UFX5447
+  pred_filtered: [31m魯[0mUFX5447
+
+[95] id=95
+  ref_filtered: 沪IANN0T
+  pred_filtered: 沪IANN[31mO[0mT
+
+[97] id=97
+  ref_filtered: 云KPH8PQ
+  pred_filtered: [31mZ[0mKPH8PQ
+
+[98] id=98
+  ref_filtered: 甘WAFF1D
+  pred_filtered: [31mH[0mWAFF[31mI[0mD
+
+[106] id=106
+  ref_filtered: 贵640A4EL
+  pred_filtered: [31m云[0m64[31mOA[0mA4EL
+
+[116] id=116
+  ref_filtered: 京W9SSW6
+  pred_filtered: [31mA[0mW9SSW6
+
+[119] id=119
+  ref_filtered: 云HFY4153
+  pred_filtered: 云[31m[missing:H][0mFY4153
+
+[123] id=123
+  ref_filtered: 浙44KH6T0
+  pred_filtered: 浙44KH6T[31mO[0m
+
+[124] id=124
+  ref_filtered: 青FY68DM
+  pred_filtered: [31m[missing:青F][0mY68DM
+
+[135] id=135
+  ref_filtered: 鲁U17652D
+  pred_filtered: [31m[missing:鲁][0mU17652D
+
+[137] id=137
+  ref_filtered: 皖10KQBDK
+  pred_filtered: [31m[missing:皖10][0mKQBDK
+
+[142] id=142
+  ref_filtered: 川M2PRKL
+  pred_filtered: [31mJI[0mM2PRKL
+
+[148] id=148
+  ref_filtered: 甘ULMA8R
+  pred_filtered: [31mH[0mULMA8R
+
+[149] id=149
+  ref_filtered: 鲁QWBY4N
+  pred_filtered: [31m[missing:鲁][0mQWBY4N
+
+[151] id=151
+  ref_filtered: 贵CBQEMM
+  pred_filtered: [31m[missing:贵C][0mBQEMM
+
+[156] id=156
+  ref_filtered: 辽P21527F
+  pred_filtered: [31m沪[0mP21527F
+
+[161] id=161
+  ref_filtered: 云G92546F
+  pred_filtered: [31mZ[0mG92546F
+
+[163] id=163
+  ref_filtered: 藏T6MDG9
+  pred_filtered: 藏T6MDG[31m6[0m9
+
+[168] id=168
+  ref_filtered: 川MFY5205
+  pred_filtered: [31mJI[0mMFY5205
+
+[173] id=173
+  ref_filtered: 鲁40LR1W学
+  pred_filtered: 鲁40[31m[missing:LR1W][0m学
+
+[174] id=174
+  ref_filtered: 津WQ71NJ
+  pred_filtered: [31m[missing:津W][0mQ7[31mI[0mNJ
+
+[175] id=175
+  ref_filtered: 宁LFP6508
+  pred_filtered: [31m礼[0mFP6508
+
+[178] id=178
+  ref_filtered: 沪B57533F
+  pred_filtered: [31mP[0mB57533F
+
+[179] id=179
+  ref_filtered: 鲁TJXZL挂
+  pred_filtered: [31m[missing:鲁T][0mJXZL挂
+
+[184] id=184
+  ref_filtered: 新ZTULC挂
+  pred_filtered: [31m[missing:新Z][0mTULC挂
+
+[191] id=191
+  ref_filtered: 粤X7XL0澳
+  pred_filtered: 粤X7XL[31mO[0m澳
+
+[194] id=194
+  ref_filtered: 湘O3PDQL
+  pred_filtered: 湘[31m0[0m3PDQL
+
+[195] id=195
+  ref_filtered: 川H6C9V0
+  pred_filtered: [31mM[0mH6C9V[31mO[0m
+
+[196] id=196
+  ref_filtered: 鲁YDG3869
+  pred_filtered: [31m魯[0mYDG3869
+
+[206] id=206
+  ref_filtered: 川U80741D
+  pred_filtered: [31mM[0mU80741D
+
+[208] id=208
+  ref_filtered: 青GFVCBL
+  pred_filtered: [31m粵[0mGFVCBL
+
+[212] id=212
+  ref_filtered: 冀KMMBH0
+  pred_filtered: 冀KMMBH[31mO[0m
+
+[220] id=220
+  ref_filtered: 青QGPJZG
+  pred_filtered: [31m[missing:青Q][0mGPJZG
+
+[221] id=221
+  ref_filtered: 甘MANZQ0
+  pred_filtered: [31mH[0mMANZQ[31mO[0m
+
+[228] id=228
+  ref_filtered: 黑O6J3CZ
+  pred_filtered: 黑[31m0[0m6J3CZ
+
+[231] id=231
+  ref_filtered: 赣K68502D
+  pred_filtered: [31m[missing:赣][0mK68502D
+
+[237] id=237
+  ref_filtered: 桂CJHBV4
+  pred_filtered: 桂CJHB[31mY[0m4
+
+[240] id=240
+  ref_filtered: 渝Q7SP4S
+  pred_filtered: [31m[missing:渝Q][0m7SP4S
+
+[241] id=241
+  ref_filtered: 新HC5TZJ
+  pred_filtered: 新HC5T[31m[missing:Z][0mJ
+
+[248] id=248
+  ref_filtered: 云D0UD3E
+  pred_filtered: [31mZ[0mD[31mO[0mUD3E
+
+[259] id=259
+  ref_filtered: 吉DDPMDT
+  pred_filtered: [31m[missing:吉][0mDDPMDT
+
+[260] id=260
+  ref_filtered: 桂71FBEPK
+  pred_filtered: [31m[missing:桂71][0mFBEPK
+
+[262] id=262
+  ref_filtered: 甘HNTZMK
+  pred_filtered: [31m[missing:甘][0mHNTZMK
+
+[265] id=265
+  ref_filtered: 赣ACDC82
+  pred_filtered: [31m[missing:赣][0mACDC82
+
+[268] id=268
+  ref_filtered: 吉Q70573D
+  pred_filtered: [31m[missing:吉Q][0m70573D
+
+[276] id=276
+  ref_filtered: 吉S6C7FA
+  pred_filtered: [31m[missing:吉S][0m6C7FA
+
+[278] id=278
+  ref_filtered: 川P7DAE4
+  pred_filtered: [31mM[0mP7DAE4
+
+[281] id=281
+  ref_filtered: 黑HRTVMX
+  pred_filtered: [31m[missing:黑HRTVMX][0m
+
+[286] id=286
+  ref_filtered: 甘YKKFTA
+  pred_filtered: [31m[missing:甘][0mYKKFTA
+
+[287] id=287
+  ref_filtered: 青V5ESL3
+  pred_filtered: [31mA[0mV5ESL3
+
+[293] id=293
+  ref_filtered: 京251N4J临
+  pred_filtered: 京25[31mI[0mN4J临
+
+[298] id=298
+  ref_filtered: 赣RTYT9Y
+  pred_filtered: [31m贛[0mRTYT9Y
+
+[307] id=307
+  ref_filtered: 新M2BTJ挂
+  pred_filtered: [31m[missing:新M][0m2BTJ挂
+
+[309] id=309
+  ref_filtered: 川O0S3PS
+  pred_filtered: [31mIII0[0m0S3PS
+
+[312] id=312
+  ref_filtered: 鄂DNZUE1
+  pred_filtered: [31m[missing:鄂][0mDNZUE1
+
+[315] id=315
+  ref_filtered: 赣QGEAQF
+  pred_filtered: [31m[missing:赣][0mQGEAQF
+
+[319] id=319
+  ref_filtered: 藏LD84YQ
+  pred_filtered: [31m冀[0mLD84YQ
+
+[321] id=321
+  ref_filtered: 贵MJC5E9
+  pred_filtered: [31m[missing:贵M][0mJC5E9
+
+[322] id=322
+  ref_filtered: 甘IF93BM
+  pred_filtered: [31mH[0mIF93BM
+
+[324] id=324
+  ref_filtered: 川FD4LSW
+  pred_filtered: [31mJ[0mFD4LSW
+
+[325] id=325
+  ref_filtered: 琼V5GKB4
+  pred_filtered: [31m[missing:琼V][0m5GKB4
+
+[328] id=328
+  ref_filtered: 辽GTQB4M
+  pred_filtered: [31mJ[0mGTQB4M
+
+[331] id=331
+  ref_filtered: 沪ISKJYC
+  pred_filtered: [31m[missing:沪][0mISKJYC
+
+[341] id=341
+  ref_filtered: 冀2823VB临
+  pred_filtered: [31m[missing:冀28][0m23VB临
+
+[344] id=344
+  ref_filtered: 闽TE87UB
+  pred_filtered: [31mA[0mTE87UB
+
+[357] id=357
+  ref_filtered: 甘WCCSCY
+  pred_filtered: [31mH[0mW[31m[missing:C][0mCSC[31mC[0mY
+
+[365] id=365
+  ref_filtered: 冀FDR4430
+  pred_filtered: [31m[missing:冀][0mFDR4430
+
+[369] id=369
+  ref_filtered: 贵UEJD1C
+  pred_filtered: [31m貴[0mEJD[31mI[0mC
+
+[370] id=370
+  ref_filtered: 粤QKJQLZ
+  pred_filtered: [31m[missing:粤][0mQKJQLZ
+
+[372] id=372
+  ref_filtered: 津WUEFT0
+  pred_filtered: [31m[missing:津W][0mU[31mefto[0m
+
+[373] id=373
+  ref_filtered: 藏DML25挂
+  pred_filtered: [31m敏[0mDML25挂
+
+[374] id=374
+  ref_filtered: 闽DVH7CS
+  pred_filtered: [31mA[0mDVH7CS
+
+[378] id=378
+  ref_filtered: 青K19371D
+  pred_filtered: [31m[missing:青K][0m19371D
+
+[381] id=381
+  ref_filtered: 辽PFN5942
+  pred_filtered: [31m沪[0mFN5942
+
+[384] id=384
+  ref_filtered: 新M72544D
+  pred_filtered: [31m浙[0mM72544D
+
+[387] id=387
+  ref_filtered: 辽QR8P77
+  pred_filtered: [31m10[0mR8P77
+
+[389] id=389
+  ref_filtered: 甘NPRP0A
+  pred_filtered: [31mH[0mNPRP[31mO[0mA
+
+[390] id=390
+  ref_filtered: 晋WNB884
+  pred_filtered: [31m晉[0mWNB884
+
+[392] id=392
+  ref_filtered: 赣NJEMYG
+  pred_filtered: [31m[missing:赣][0mNJEMYG
+
+[394] id=394
+  ref_filtered: 宁ZDG0LY
+  pred_filtered: 宁ZDG[31mO[0mLY
+
+[396] id=396
+  ref_filtered: 甘MDQ1802
+  pred_filtered: [31mH[0mMDQ1802
+
+[398] id=398
+  ref_filtered: 苏UQY6A挂
+  pred_filtered: 苏[31m口[0mQY6A挂
+
+[402] id=402
+  ref_filtered: 冀N57850D
+  pred_filtered: [31mM[0mN57850D
+
+[404] id=404
+  ref_filtered: 陕GDVBKY
+  pred_filtered: [31m陝[0mGDVBKY
+
+[410] id=410
+  ref_filtered: 川KKQRYC
+  pred_filtered: [31mJI[0mKKQRYC
+
+[413] id=413
+  ref_filtered: 辽JVHCFM
+  pred_filtered: [31m1[0mJVHCFM
+
+[419] id=419
+  ref_filtered: 粤MPE0Q澳
+  pred_filtered: 粤MPE[31mO[0mQ澳
+
+[422] id=422
+  ref_filtered: 晋18NP63E
+  pred_filtered: [31m[missing:晋18][0mNP63E
+
+[430] id=430
+  ref_filtered: 川W62235F
+  pred_filtered: [31mJH[0m62235F
+
+[431] id=431
+  ref_filtered: 渝IEFHVR
+  pred_filtered: [31m[missing:渝][0mIEFHVR
+
+[434] id=434
+  ref_filtered: 宁V12133D
+  pred_filtered: [31mT[0mV12133D
+
+[456] id=456
+  ref_filtered: 云YVLYNH
+  pred_filtered: [31mZ[0mYVLYNH
+
+[458] id=458
+  ref_filtered: 鄂O5YP43
+  pred_filtered: 鄂[31m0[0m5YP43
+
+[459] id=459
+  ref_filtered: 青60TLFFD
+  pred_filtered: [31m[missing:青60][0mTLFFD
+
+[461] id=461
+  ref_filtered: 甘LFX1061
+  pred_filtered: [31mH[0mLFX1061
+
+[462] id=462
+  ref_filtered: 吉YZGS6K
+  pred_filtered: [31m[missing:吉Y][0mZ[31m6[0mS6K
+
+[470] id=470
+  ref_filtered: 豫RJJW6F
+  pred_filtered: 豫R[31mJ[0mJJW6F
+
+[474] id=474
+  ref_filtered: 云BEGP0J
+  pred_filtered: [31mZ[0mBEGP[31mO[0mJ
+
+[481] id=481
+  ref_filtered: 宁WULUT挂
+  pred_filtered: [31m[missing:宁W][0mULUT挂
+
+[489] id=489
+  ref_filtered: 晋RD18753
+  pred_filtered: [31m鄂[0mD18753
+
+[490] id=490
+  ref_filtered: 蒙Q21545D
+  pred_filtered: [31m[missing:蒙Q][0m21545D
+
+[492] id=492
+  ref_filtered: 甘HPHYZC
+  pred_filtered: [31m[missing:甘H][0mPHYZC
+
+[494] id=494
+  ref_filtered: 粤CJRU5澳
+  pred_filtered: [31m粵[0mCJRU5澳
+
+[504] id=504
+  ref_filtered: 甘KD48038
+  pred_filtered: [31mH[0mKD48038
+
+[519] id=519
+  ref_filtered: 云FWUJTP
+  pred_filtered: [31mZ[0mFWUJTP
+
+[520] id=520
+  ref_filtered: 鄂TC21S学
+  pred_filtered: [31mB[0mTC21S[31m[missing:学][0m
+
+[521] id=521
+  ref_filtered: 川S58182D
+  pred_filtered: [31mJL[0mS58182D
+
+[527] id=527
+  ref_filtered: 赣M9174挂
+  pred_filtered: [31m[missing:赣M][0m9174挂
+
+[530] id=530
+  ref_filtered: 赣D1GF6挂
+  pred_filtered: [31m[missing:赣D][0m1[31m6[0mF6挂
+
+[534] id=534
+  ref_filtered: 鄂74PK0FD
+  pred_filtered: 鄂74PK[31mO[0mFD
+
+[535] id=535
+  ref_filtered: 甘CGNPKE
+  pred_filtered: [31mH[0mCGNPKE
+
+[539] id=539
+  ref_filtered: 甘MDQ7045
+  pred_filtered: [31mH[0mMDQ7045
+
+[540] id=540
+  ref_filtered: 粤RF69505
+  pred_filtered: 粤[31m[missing:R][0mF69505
+
+[541] id=541
+  ref_filtered: 川P83801F
+  pred_filtered: [31mJI[0mP83801F
+
+[546] id=546
+  ref_filtered: 晋ACLAHE
+  pred_filtered: [31m[missing:晋][0mACLAHE
+
+[547] id=547
+  ref_filtered: 粤06B4N8X
+  pred_filtered: [31m[missing:粤06][0mB4N8X
+
+[552] id=552
+  ref_filtered: 宁32KE0LK
+  pred_filtered: 宁32KE[31mO[0mLK
+
+[554] id=554
+  ref_filtered: 吉FT1LS4
+  pred_filtered: 吉FT[31mI[0mLS4
+
+[559] id=559
+  ref_filtered: 粤K76WV学
+  pred_filtered: [31mB[0mK76WV学
+
+[562] id=562
+  ref_filtered: 粤R551R港
+  pred_filtered: [31m粵[0mR551R港
+
+[571] id=571
+  ref_filtered: 津W07415F
+  pred_filtered: 津[31mH[0m07415F
+
+[573] id=573
+  ref_filtered: 冀741WXWS
+  pred_filtered: [31m[missing:冀74][0m1WXWS
+
+[579] id=579
+  ref_filtered: 粤O794N澳
+  pred_filtered: 粤[31m0[0m794N澳
+
+[581] id=581
+  ref_filtered: 川C93539F
+  pred_filtered: [31m[missing:川C][0m93539F
+
+[583] id=583
+  ref_filtered: 蒙H5KTVF
+  pred_filtered: [31m[missing:蒙][0mH5KTVF
+
+[584] id=584
+  ref_filtered: 沪M72149D
+  pred_filtered: 沪[31m[missing:M][0m72149D
+
+[587] id=587
+  ref_filtered: 川ZFX0903
+  pred_filtered: [31mIII[0mZFX0903
+
+[588] id=588
+  ref_filtered: 辽C71423F
+  pred_filtered: [31mX[0mC71423F
+
+[590] id=590
+  ref_filtered: 辽RNJMC1
+  pred_filtered: [31m[missing:辽R][0mNJMC1
+
+[600] id=600
+  ref_filtered: 甘L07471D
+  pred_filtered: [31m[missing:甘L][0m07471[31m0[0m
+
+[609] id=609
+  ref_filtered: 津OHUNL9
+  pred_filtered: [31m[missing:津O][0mHUNL9
+
+[615] id=615
+  ref_filtered: 辽GPECHE
+  pred_filtered: [31mI[0mGPECHE
+
+[616] id=616
+  ref_filtered: 黑QWAB5挂
+  pred_filtered: [31m[missing:黑Q][0mWAB5挂
+
+[617] id=617
+  ref_filtered: 琼57Z0FHU
+  pred_filtered: 琼57Z[31mO[0mFHU
+
+[623] id=623
+  ref_filtered: 辽U29550D
+  pred_filtered: [31mX[0mU29550D
+
+[628] id=628
+  ref_filtered: 粤ZRFKC2
+  pred_filtered: [31m粵[0mZRFKC2
+
+[633] id=633
+  ref_filtered: 新JPMUKY
+  pred_filtered: [31m[missing:新J][0mPMUKY
+
+[638] id=638
+  ref_filtered: 皖33E22WJ
+  pred_filtered: [31m[missing:皖33][0mE22WJ
+
+[647] id=647
+  ref_filtered: 琼K03131F
+  pred_filtered: [31m陕[0mK03131F
+
+[649] id=649
+  ref_filtered: 陕XQ713E
+  pred_filtered: [31m[missing:陕X][0mQ713E
+
+[653] id=653
+  ref_filtered: 辽Z12673D
+  pred_filtered: [31m[missing:辽Z][0m12673D
+
+[664] id=664
+  ref_filtered: 云L5UY8H
+  pred_filtered: [31mZ[0mL5UY8H
+
+[674] id=674
+  ref_filtered: 津VZQCRC
+  pred_filtered: 津VZQCR[31mc[0m
+
+[677] id=677
+  ref_filtered: 宁NCBA10
+  pred_filtered: [31m[missing:宁][0mNCBA10
+
+[678] id=678
+  ref_filtered: 皖31K7UUV
+  pred_filtered: [31m[missing:皖31][0mK7UU[31mU[0mV
+
+[685] id=685
+  ref_filtered: 甘FULUVN
+  pred_filtered: [31m[missing:甘][0mFULUVN
+
+[686] id=686
+  ref_filtered: 冀P0G817
+  pred_filtered: 冀[31m户[0m0G817
+
+[687] id=687
+  ref_filtered: 豫O9VBCJ
+  pred_filtered: 豫[31m0[0m9VBCJ
+
+[690] id=690
+  ref_filtered: 闽WYPRFN
+  pred_filtered: [31m[missing:闽][0mWYPRFN
+
+[691] id=691
+  ref_filtered: 甘FFC1152
+  pred_filtered: [31mH[0mFFC1152
+
+[697] id=697
+  ref_filtered: 鲁T0AEA学
+  pred_filtered: [31m[missing:鲁][0mT[31mO[0mA[31mF[0mA[31m[missing:学][0m
+
+[699] id=699
+  ref_filtered: 粤OW7N7港
+  pred_filtered: 粤[31m0[0mW7N7港
+
+[702] id=702
+  ref_filtered: 苏DDN0469
+  pred_filtered: 苏DDN[31mO[0m469
+
+[706] id=706
+  ref_filtered: 甘VAXUD3
+  pred_filtered: [31mH[0mVAXUD3
+
+[708] id=708
+  ref_filtered: 云PAD00Y
+  pred_filtered: [31mZ[0mPAD[31mOO[0mY
+
+[709] id=709
+  ref_filtered: 贵98A7DEZ
+  pred_filtered: [31m[missing:贵98][0mA7DEZ
+
+[711] id=711
+  ref_filtered: 辽TARCJE
+  pred_filtered: [31mI[0mTAR[31m[missing:C][0mJE
+
+[712] id=712
+  ref_filtered: 浙E1VAH学
+  pred_filtered: 浙E[31mI[0mVAH学
+
+[715] id=715
+  ref_filtered: 闽38S0MMT
+  pred_filtered: 闽38S[31mO[0mMMT
+
+[720] id=720
+  ref_filtered: 甘EDK9335
+  pred_filtered: [31m[missing:甘][0mEDK9335
+
+[721] id=721
+  ref_filtered: 鲁4242EZ5
+  pred_filtered: 鲁[31m[missing:42][0m42EZ5
+
+[722] id=722
+  ref_filtered: 粤MKBAF澳
+  pred_filtered: 粤MKBAF[31m[missing:澳][0m
+
+[730] id=730
+  ref_filtered: 藏915X1JG
+  pred_filtered: [31m[missing:藏91][0m5X1JG
+
+[735] id=735
+  ref_filtered: 吉DKF4Z挂
+  pred_filtered: [31m[missing:吉D][0mKF4Z[31m推[0m
+
+[740] id=740
+  ref_filtered: 鲁WDW6674
+  pred_filtered: 鲁[31m[missing:W][0mDW6674
+
+[755] id=755
+  ref_filtered: 苏JFJXXH
+  pred_filtered: [31m[missing:苏][0mJFJXXH
+
+[758] id=758
+  ref_filtered: 沪F430P0
+  pred_filtered: 沪F430P[31mO[0m
+
+[761] id=761
+  ref_filtered: 粤KAKQNL
+  pred_filtered: [31m[missing:粤K][0mAKQNL
+
+[764] id=764
+  ref_filtered: 黑TV1EKT
+  pred_filtered: [31mE[0mTV[31mI[0mEKT
+
+[768] id=768
+  ref_filtered: 甘TDM1784
+  pred_filtered: 甘[31m[missing:T][0mDM1784
+
+[771] id=771
+  ref_filtered: 皖85KTK7L
+  pred_filtered: [31m[missing:皖85][0mKTK7L
+
+[777] id=777
+  ref_filtered: 川F81890D
+  pred_filtered: [31mJIE[0m81890D
+
+[779] id=779
+  ref_filtered: 川MQGBG5
+  pred_filtered: [31mXI[0mMQGBG5
+
+[780] id=780
+  ref_filtered: 皖DW9GER
+  pred_filtered: [31m[missing:皖D][0mW9GER
+
+[789] id=789
+  ref_filtered: 辽O542LR
+  pred_filtered: 辽[31m0[0m542LR
+
+[790] id=790
+  ref_filtered: 赣JDH2737
+  pred_filtered: [31m轄[0mJDH2737
+
+[791] id=791
+  ref_filtered: 琼O6CEM9
+  pred_filtered: 琼[31m0[0m6CEM9
+
+[792] id=792
+  ref_filtered: 豫W31864F
+  pred_filtered: 豫[31mH[0m31864F
+
+[804] id=804
+  ref_filtered: 藏JCU7QV
+  pred_filtered: [31m[missing:藏J][0mC[31m[missing:U][0m7QV
+
+[812] id=812
+  ref_filtered: 冀WHK7LN
+  pred_filtered: [31m[missing:冀][0mWHK7LN
+
+[817] id=817
+  ref_filtered: 冀7244AH学
+  pred_filtered: 冀[31mA[0m7244AH学
+
+[819] id=819
+  ref_filtered: 粤M0RZ9挂
+  pred_filtered: [31m[missing:粤][0mM0RZ9挂
+
+[823] id=823
+  ref_filtered: 甘PF06131
+  pred_filtered: [31mH[0mPF06131
+
+[827] id=827
+  ref_filtered: 甘Y8JL99
+  pred_filtered: 甘[31m丫[0m8JL99
+
+[829] id=829
+  ref_filtered: 陕XDS78K
+  pred_filtered: [31m陝[0mXDS78K
+
+[849] id=849
+  ref_filtered: 吉JB0NFQ
+  pred_filtered: 吉JB[31mO[0mNFQ
+
+[859] id=859
+  ref_filtered: 粤WZCDLS
+  pred_filtered: [31m粵[0mWZCDLS
+
+[864] id=864
+  ref_filtered: 贵66JY4DL
+  pred_filtered: [31m[missing:贵66][0mJY4DL
+
+[865] id=865
+  ref_filtered: 吉QYZK0A
+  pred_filtered: 吉QYZK[31mO[0mA
+
+[866] id=866
+  ref_filtered: 湘C00835F
+  pred_filtered: [31m[missing:湘C][0m00835F
+
+[869] id=869
+  ref_filtered: 湘TVPSWT
+  pred_filtered: [31mA[0mTVPSWT
+
+[872] id=872
+  ref_filtered: 辽U7LD2D
+  pred_filtered: [31mI[0mU7LD2D
+
+[879] id=879
+  ref_filtered: 宁W4U26挂
+  pred_filtered: [31m[missing:宁W][0m4[31m1[0m2[31m82[0m
+
+[886] id=886
+  ref_filtered: 渝W74KU1
+  pred_filtered: 渝W74KU[31mI[0m
+
+[897] id=897
+  ref_filtered: 藏JWJUBP
+  pred_filtered: [31m[missing:藏J][0mWJUBP
+
+[898] id=898
+  ref_filtered: 沪I9C1V挂
+  pred_filtered: [31m[missing:沪I][0m9C1V挂
+
+[907] id=907
+  ref_filtered: 苏TXDQCN
+  pred_filtered: 苏TXD[31mO[0mQCN
+
+[916] id=916
+  ref_filtered: 湘M0T8YK
+  pred_filtered: [31mO[0mT8YK
+
+[917] id=917
+  ref_filtered: 吉57H6CK临
+  pred_filtered: [31m[missing:吉57][0mH6CK临
+
+[925] id=925
+  ref_filtered: 鲁WNJQQC
+  pred_filtered: [31m[missing:鲁][0mWNJQQC
+
+[926] id=926
+  ref_filtered: 晋UWHSY6
+  pred_filtered: [31m[missing:晋][0mUWHSY6
+
+[928] id=928
+  ref_filtered: 赣HW5D3U
+  pred_filtered: [31m轄[0mHW5D3U
+
+[958] id=958
+  ref_filtered: 甘NN8G1E
+  pred_filtered: [31m[missing:甘][0mNN8G1E
+
+[959] id=959
+  ref_filtered: 川Y08038F
+  pred_filtered: [31mJL[0mY08038F
+
+[960] id=960
+  ref_filtered: 赣DJ264J
+  pred_filtered: [31m贛[0mDJ264J
+
+[962] id=962
+  ref_filtered: 冀16H3ESV
+  pred_filtered: 冀[31m[missing:16][0mH3ESV
+
+[970] id=970
+  ref_filtered: 甘NR0KZL
+  pred_filtered: [31m[missing:甘][0mNR[31mO[0mKZL
+
+[973] id=973
+  ref_filtered: 津JLCT0学
+  pred_filtered: 津JLCT[31mO[0m学
+
+[981] id=981
+  ref_filtered: 沪YVQDU挂
+  pred_filtered: [31mvdr[0m
+
+[986] id=986
+  ref_filtered: 沪JH0CV8
+  pred_filtered: 沪JH[31mO[0mCV8
+
+[989] id=989
+  ref_filtered: 琼X49487F
+  pred_filtered: [31m凉[0mX49487F
+
+[992] id=992
+  ref_filtered: 甘O8S3JS
+  pred_filtered: 甘[31m0[0m8S3JS
+
+统计：
+  条目错误数: 236/992  错误率: 23.7903%
+  chinese 错误: 183/1103  错误率: 16.5911%
+  letter 错误: 106/3384  错误率: 3.1324%
+  digit 错误: 80/2926  错误率: 2.7341%
