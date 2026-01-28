@@ -21,8 +21,9 @@ from qwen_vl_utils import process_vision_info
 
 # -------- config --------
 DEFAULT_MODEL_PATH = os.environ.get("VLM_MODEL_PATH", "./models/Qwen/Qwen3-VL-4B-Instruct")
-DEFAULT_MAX_MODEL_LEN = int(os.environ.get("VLM_MAX_MODEL_LEN", "4096"))
+DEFAULT_MAX_MODEL_LEN = int(os.environ.get("VLM_MAX_MODEL_LEN", "2048"))
 DEFAULT_ENFORCE_EAGER = os.environ.get("VLM_ENFORCE_EAGER", "1") == "1"
+DEFAULT_GPU_MEMORY_UTILIZATION = float(os.environ.get("VLM_GPU_MEMORY_UTILIZATION", "0.7"))
 LOG_DIR = os.environ.get("VLM_LOG_DIR", "log")
 
 DEFAULT_PROMPT = "Locate car license in bbox. Recognize license text. Determine types of license."
@@ -49,26 +50,33 @@ def human_bytes(n: int) -> str:
 
 def cuda_mem_snapshot() -> Dict[str, Any]:
     if not torch.cuda.is_available():
-        return {"cuda": False}
-    import pynvml
-    pynvml.nvmlInit()
-    idx = torch.cuda.current_device()
-    h = pynvml.nvmlDeviceGetHandleByIndex(idx)
-    mi = pynvml.nvmlDeviceGetMemoryInfo(h)
-    name = pynvml.nvmlDeviceGetName(h)
-    if isinstance(name, bytes):
-        name = name.decode("utf-8", errors="ignore")
-    return {
-        "cuda": True,
-        "device_id": idx,
-        "device_name": name,
-        "used": int(mi.used),
-        "free": int(mi.free),
-        "total": int(mi.total),
-    }
+        return {"cuda": False, "error": "cuda not available"}
+    try:
+        import pynvml
+    except ModuleNotFoundError as exc:
+        return {"cuda": False, "error": f"pynvml not available: {exc}"}
+    try:
+        pynvml.nvmlInit()
+        idx = torch.cuda.current_device()
+        h = pynvml.nvmlDeviceGetHandleByIndex(idx)
+        mi = pynvml.nvmlDeviceGetMemoryInfo(h)
+        name = pynvml.nvmlDeviceGetName(h)
+        if isinstance(name, bytes):
+            name = name.decode("utf-8", errors="ignore")
+        return {
+            "cuda": True,
+            "device_id": idx,
+            "device_name": name,
+            "used": int(mi.used),
+            "free": int(mi.free),
+            "total": int(mi.total),
+        }
+    except pynvml.NVMLError as exc:
+        return {"cuda": False, "error": f"nvml error: {exc}"}
 def format_cuda_mem(mem: Dict[str, Any]) -> str:
     if not mem.get("cuda"):
-        return "CUDA: 不可用"
+        err = mem.get("error")
+        return f"CUDA: 不可用{f' ({err})' if err else ''}"
     return (
         # f"CUDA[{mem['device_id']}] {mem['device_name']} | "
         f"used={human_bytes(mem['used'])}, free={human_bytes(mem['free'])}, total={human_bytes(mem['total'])}"
@@ -270,6 +278,13 @@ def start(req: StartRequest):
     engine.max_model_len = int(req.max_model_len or DEFAULT_MAX_MODEL_LEN)
     engine.enforce_eager = bool(req.enforce_eager) if req.enforce_eager is not None else DEFAULT_ENFORCE_EAGER
 
+    gpu_memory_utilization = DEFAULT_GPU_MEMORY_UTILIZATION
+    mem = cuda_mem_snapshot()
+    if mem.get("cuda") and mem.get("total"):
+        free_ratio = mem["free"] / mem["total"]
+        if gpu_memory_utilization > free_ratio:
+            gpu_memory_utilization = max(0.1, free_ratio * 0.98)
+
     t0 = time.perf_counter()
     processor = AutoProcessor.from_pretrained(model_path)
     llm = LLM(
@@ -282,6 +297,7 @@ def start(req: StartRequest):
         seed=0,
         disable_log_stats=True,
         enforce_eager=engine.enforce_eager,
+        gpu_memory_utilization=gpu_memory_utilization,
     )
     t1 = time.perf_counter()
 
